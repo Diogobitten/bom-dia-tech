@@ -1,0 +1,26 @@
+{
+  "nvidia.webp": {
+    "alt": "Sede da NVIDIA em Santa Clara em 2018",
+    "credit": "Arquivo: sede da NVIDIA · Coolcaesar",
+    "source": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "versão WebP redimensionada"
+  },
+  "microsoft.webp": {
+    "alt": "Prédio 92 da Microsoft em Redmond, foto de 2016",
+    "credit": "Arquivo: campus da Microsoft · Coolcaesar",
+    "source": "https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "versão WebP redimensionada"
+  },
+  "ps5.webp": {
+    "alt": "Console PlayStation 5 e controle DualSense, foto de arquivo",
+    "credit": "Arquivo: PS5 com DualSense · Osh33m",
+    "source": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "versão WebP redimensionada"
+  }
+}
