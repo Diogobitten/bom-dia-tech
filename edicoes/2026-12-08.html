@@ -1,0 +1,515 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/><meta name="theme-color" content="#0d151a"/><meta name="description" content="Bom Dia, Tech! Edição 011: agentes de IA, MAI Transcribe, Guns of Eschaton e Only Murders in London."/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="pt_BR"/>
+<meta property="og:site_name" content="Bom Dia, Tech!"/>
+<meta property="og:title" content="Bom Dia, Tech!"/>
+<meta property="og:description" content="Seu jornal diário de IA, tecnologia, games, filmes e séries."/>
+<meta property="og:url" content="https://bom-dia-tech.vercel.app/"/>
+<meta property="og:image" content="https://bom-dia-tech.vercel.app/assets/brand/bom-dia-tech-share-v1.jpg"/>
+<meta property="og:image:type" content="image/jpeg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Capa do Bom Dia, Tech! com o mascote Buddha de óculos."/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Bom Dia, Tech!"/>
+<meta name="twitter:description" content="Seu jornal diário de IA, tecnologia, games, filmes e séries."/>
+<meta name="twitter:image" content="https://bom-dia-tech.vercel.app/assets/brand/bom-dia-tech-share-v1.jpg"/>
+<meta name="twitter:image:alt" content="Capa do Bom Dia, Tech! com o mascote Buddha de óculos."/>
+<title>Bom Dia, Tech! · Edição 011 · 08.12.2026 · 07h30</title><style>
+:root{--paper:#f6f4ee;--surface:#fffefa;--ink:#151b21;--muted:#67717a;--line:#d9dcd8;--deep:#142b35;--blue:#2156c4;--lime:#c8ff72;--shadow:0 16px 44px rgba(20,32,40,.08);--round:18px;--reading-scale:1;color-scheme:light}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}body.dark{--paper:#0d151a;--surface:#142127;--ink:#f4f1e8;--muted:#b0babe;--line:#35444c;--deep:#d9f4ed;--blue:#94b6ff;--shadow:0 16px 40px rgba(0,0,0,.2);color-scheme:dark}a{color:inherit}button{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible{outline:3px solid #ef8d5b;outline-offset:3px}svg{display:block;max-width:100%}body{min-height:100vh}.wrap{max-width:1180px;margin:0 auto;padding:0 24px}.topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 94%,transparent);border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.toprow{height:66px;display:flex;align-items:center;gap:16px}.brand{text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}.brandmark{width:36px;height:36px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-size:20px;font-weight:900;border-radius:11px;letter-spacing:-3px;transform:rotate(-5deg)}.brandword{font-weight:900;letter-spacing:-.055em;font-size:20px;line-height:1}.brandword em{font-style:normal;color:#4a84dc}.topdate{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-left:auto}.tools{display:flex;gap:7px}.tool{border:1px solid var(--line);background:var(--surface);color:var(--ink);height:36px;min-width:36px;border-radius:10px;cursor:pointer;font-weight:800}.tool:hover{border-color:var(--blue)}.progress{height:3px;width:0;background:#f28a4b;position:absolute;bottom:0;left:0;transition:width .06s linear,background-color .12s linear;box-shadow:0 0 8px rgba(242,138,75,.22)}.masthead{padding:48px 0 28px;text-align:center}.eyebrow,.kicker,.category{text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:850}.masthead .eyebrow{color:var(--blue)}.masthead h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(58px,11vw,116px);letter-spacing:-.075em;font-weight:800;line-height:.94;margin:14px 0 14px}.masthead h1 span{color:#2570aa}.leadline{font-size:16px;color:var(--muted);margin:0}.masthead-meta{display:flex;align-items:center;justify-content:space-between;padding:16px 0 12px;border-bottom:4px double var(--line);border-top:1px solid var(--line);font-size:11px;letter-spacing:.1em;font-weight:800;text-transform:uppercase;margin-top:32px}.pill{display:inline-flex;align-items:center;gap:7px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:850;border:1px solid currentColor;border-radius:100px;padding:5px 10px}.dot{width:7px;height:7px;border-radius:50%;background:#d1eb83;display:inline-block}.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:440px;background:#112b34;color:#fffdf3;border-radius:20px;overflow:hidden;margin-top:27px;box-shadow:var(--shadow);text-decoration:none;transition:transform .22s,box-shadow .22s}.hero:hover{transform:translateY(-4px);box-shadow:0 25px 48px rgba(20,32,40,.15)}.hero-copy{padding:clamp(28px,4.2vw,58px);display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:25px;position:relative;z-index:1}.hero .category{color:var(--lime)}.hero h2{font-family:Georgia,serif;font-weight:700;font-size:clamp(37px,4.5vw,62px);line-height:1.02;letter-spacing:-.058em;margin:14px 0}.hero p{color:#cfdddd;line-height:1.65;max-width:420px;font-size:15px}.readlink{font-size:13px;font-weight:850;display:inline-flex;align-items:center;gap:12px;letter-spacing:.01em}.readlink .arrow{width:34px;height:34px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font-size:17px}.hero-visual{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 46%,#477584 0%,#203f4b 37%,#0d2530 83%);display:grid;place-items:center}.hero-visual:before{content:"";position:absolute;width:470px;height:470px;border:1px solid #719cac69;border-radius:50%;box-shadow:0 0 0 65px #bedad713,0 0 0 130px #bedad70a}.hero-visual:after{content:"AUDIT / MODEL / SYSTEM";position:absolute;bottom:17px;right:24px;color:#f5ffef70;font-size:10px;letter-spacing:.24em;font-weight:700}.audit-svg{width:88%;filter:drop-shadow(0 20px 30px #0004);position:relative;z-index:1}.ticker{display:flex;align-items:center;gap:12px;overflow:auto;padding:19px 0;white-space:nowrap;border-bottom:1px solid var(--line);scrollbar-width:none}.ticker-label{font-size:10px;font-weight:900;letter-spacing:.15em;color:var(--blue)}.ticker a{text-decoration:none;color:var(--muted);font-size:12px;font-weight:750}.ticker a:hover{color:var(--blue)}.ticker-sep{color:#adb4b1}.sectionhead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:42px 0 18px}.sectionhead h2{font-family:Georgia,serif;font-size:30px;letter-spacing:-.04em;line-height:1.05;margin:0}.sectionhead .index{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.13em;font-weight:800}.grid-news{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.news-card{grid-column:span 4;background:var(--surface);border:1px solid var(--line);border-radius:var(--round);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}.news-card.wide{grid-column:span 6}.news-card:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:var(--shadow)}.thumb{height:205px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}.thumb svg{width:88%;height:88%;transition:transform .24s}.news-card:hover .thumb svg{transform:scale(1.04)}.thumb-gemini{background:radial-gradient(circle at 54% 45%,#87a9fa,#244780 47%,#081c42)}.thumb-meta{background:radial-gradient(circle at 30% 70%,#cedeff,#e4eefe 35%,#d5e3ef 80%)}.thumb-pad{background:linear-gradient(125deg,#2b1d55,#52329e,#99a4ff)}.thumb-games{background:radial-gradient(circle at 64% 37%,#ba5141,#4d1d2b 45%,#151922 90%)}.thumb-castle{background:linear-gradient(150deg,#25213a,#723948 68%,#e47863)}.thumb-tips{background:radial-gradient(circle at 75% 10%,#f5f6ae,#daf29f 50%,#9ec8a5)}.cardbody{padding:20px;display:flex;flex-direction:column;flex:1}.cardbody .category{color:var(--blue);font-size:10px}.cardbody h3{font-family:Georgia,serif;font-size:25px;line-height:1.12;letter-spacing:-.035em;margin:10px 0}.cardbody p{font-size:13px;color:var(--muted);line-height:1.6;margin:0 0 22px}.cardfoot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:13px;font-size:11px;font-weight:750;color:var(--muted)}.cardfoot .go{font-size:19px;color:var(--ink)}.tipsbanner{background:var(--lime);color:#172c26;border-radius:20px;padding:28px;display:grid;grid-template-columns:.85fr 1.15fr;gap:20px;align-items:center;margin:16px 0;text-decoration:none;transition:transform .2s}.tipsbanner:hover{transform:translateY(-3px)}.tipsbanner h3{font:700 34px/1.07 Georgia,serif;letter-spacing:-.045em;margin:8px 0 8px}.tipsbanner p{margin:0;font-size:13px}.tip-bubbles{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.tip-bubbles span{border-radius:100px;background:#ffffffaf;padding:12px 15px;font-size:13px;font-weight:750}.bottom{margin-top:55px;padding:32px 0 44px;border-top:1px solid var(--line);display:flex;gap:20px;justify-content:space-between;color:var(--muted);font-size:12px}.bottom strong{color:var(--ink)}.article-page{display:none}.article-page.active{display:block}.home.hidden{display:none}.article-shell{max-width:920px;margin:auto;padding:30px 24px 85px}.backrow{display:flex;justify-content:space-between;align-items:center;margin:8px 0 38px;gap:12px}.back{display:inline-flex;gap:10px;align-items:center;text-decoration:none;font-weight:800;font-size:13px;color:var(--blue)}.editionlabel{font-size:11px;color:var(--muted);letter-spacing:.12em;font-weight:750;text-transform:uppercase}.article-head{text-align:center;max-width:770px;margin:auto}.article-head .category{color:var(--blue)}.article-head h1{font:700 clamp(39px,6vw,75px)/1.06 Georgia,serif;letter-spacing:-.065em;margin:16px 0 22px}.article-deck{font-size:clamp(17px,2.5vw,22px);line-height:1.5;color:var(--muted);max-width:740px;margin:0 auto 25px}.byline{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--muted);font-size:12px;font-weight:700;flex-wrap:wrap;margin-bottom:28px}.byline .sep{opacity:.4}.cover-art{border-radius:20px;min-height:330px;margin-bottom:48px;overflow:hidden;display:grid;place-items:center}.cover-art svg{width:min(85%,620px);max-height:380px}.article-prose{max-width:710px;margin:0 auto;font-family:Georgia,"Times New Roman",serif;font-size:calc(19px * var(--reading-scale));line-height:1.78}.article-prose p{margin:0 0 25px}.article-prose .drop:first-letter{float:left;font-size:4em;line-height:.79;padding:11px 10px 0 0;font-weight:700;color:var(--blue)}.article-prose h2{font:700 calc(29px * var(--reading-scale))/1.18 system-ui,-apple-system,sans-serif;letter-spacing:-.05em;margin:48px 0 16px}.article-prose h3{font:800 calc(21px * var(--reading-scale))/1.3 system-ui,-apple-system,sans-serif;letter-spacing:-.02em;margin:27px 0 10px}.article-prose strong{font-weight:800}.article-prose ol,.article-prose ul{padding-left:25px;margin-bottom:25px}.article-prose li{padding-left:4px;margin-bottom:10px}.pullquote{font:700 clamp(25px,3vw,37px)/1.22 Georgia,serif;letter-spacing:-.03em;padding:22px 0 24px;border-top:3px solid var(--ink);border-bottom:1px solid var(--line);margin:44px 0}.note{border-left:4px solid #5093ca;background:color-mix(in srgb,var(--blue) 7%,var(--surface));padding:18px 22px;font:500 calc(15px * var(--reading-scale))/1.65 system-ui,sans-serif;margin:30px 0;border-radius:0 12px 12px 0}.note strong{font-weight:850}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:30px 0}.fact{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:16px 10px;text-align:center;font-family:system-ui}.fact b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.05em}.fact small{font-size:11px;color:var(--muted);line-height:1.4;display:block;margin-top:6px}.diagram{border-radius:17px;background:var(--surface);border:1px solid var(--line);padding:18px;margin:25px 0;font-family:system-ui}.diagram-grid{display:grid;grid-template-columns:1fr 34px 1fr;gap:7px;align-items:center}.diagram-cell{padding:17px 14px;border-radius:12px;background:color-mix(in srgb,var(--paper) 65%,var(--surface));font-size:13px;line-height:1.5}.diagram-cell b{display:block;margin-bottom:4px}.diagram-arrow{text-align:center;font-size:23px;color:var(--blue)}.sourcebox{margin-top:50px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--surface);font:14px/1.6 system-ui}.sourcebox h3{margin:0 0 13px;font-size:16px}.sourcebox a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.sourcebox li{margin-bottom:8px}.nextrow{max-width:710px;margin:40px auto 0;display:flex;gap:12px;justify-content:space-between}.navbtn{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:13px 16px;text-decoration:none;font-size:12px;font-weight:800;max-width:48%}.navbtn:hover{border-color:var(--blue)}.promptbox{border-radius:14px;background:#101e2c;color:#d4edec;padding:19px 22px;margin:17px 0 22px;font:13px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;position:relative}.copybtn{font:700 11px system-ui;position:absolute;right:10px;top:10px;border:1px solid #ffffff64;background:#243e52;color:white;padding:6px 10px;border-radius:8px;cursor:pointer}.article-prose .promptbox{font-size:13px}.inline-footer{max-width:710px;margin:35px auto 0;text-align:center;color:var(--muted);font-size:11px}.icon-figure{font:800 130px/1 system-ui;letter-spacing:-.12em;color:#dbffc3;text-shadow:12px 12px 0 #204c44}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);background:#172a34;color:#fff;padding:11px 20px;font-size:12px;border-radius:10px;z-index:100;opacity:0;transition:transform .25s,opacity .25s;pointer-events:none}.toast.show{transform:translate(-50%,0);opacity:1}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:850px){.news-card{grid-column:span 6}.hero{min-height:380px}.hero-copy{padding:32px}.hero h2{font-size:42px}.hero-visual:before{width:300px;height:300px}.bottom{flex-wrap:wrap}}
+@media(max-width:600px){.wrap{padding:0 15px}.toprow{height:60px}.brandword{font-size:18px}.topdate{display:none}.masthead{padding-top:35px}.masthead h1{font-size:65px}.leadline{font-size:12px}.masthead-meta{font-size:9px;gap:14px;line-height:1.3}.hero{grid-template-columns:1fr;min-height:0;border-radius:15px}.hero-copy{padding:27px 25px}.hero h2{font-size:44px}.hero-visual{height:245px;order:-1}.audit-svg{width:70%}.hero-visual:before{width:240px;height:240px}.hero p{font-size:14px}.sectionhead{margin-top:33px}.sectionhead h2{font-size:27px}.news-card,.news-card.wide{grid-column:span 12}.thumb{height:190px}.tipsbanner{grid-template-columns:1fr;gap:18px}.tip-bubbles{justify-content:flex-start}.article-shell{padding:20px 16px 70px}.article-head h1{font-size:44px}.article-deck{font-size:17px}.cover-art{min-height:230px;margin-bottom:32px}.article-prose{font-size:calc(18px * var(--reading-scale));line-height:1.72}.article-prose h2{font-size:calc(27px * var(--reading-scale))}.facts{gap:5px}.fact{padding:12px 5px}.fact b{font-size:24px}.fact small{font-size:9px}.diagram-grid{grid-template-columns:1fr}.diagram-arrow{transform:rotate(90deg)}.backrow{margin-bottom:28px}.nextrow{flex-direction:column}.navbtn{max-width:100%}.bottom{padding-bottom:30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* v2 - navigation and appearance are progressive enhancements, not dependent on JS. */
+html{scroll-behavior:auto!important}
+
+.article-page{display:block;scroll-margin-top:74px}
+.article-page.active{display:block}
+.home.hidden{display:none}
+@supports selector(body:has(.article-page:target)) {
+ body:not(:has(.article-page:target)) .article-page{display:none}
+ body:has(.article-page:target) .home{display:none}
+ body:has(.article-page:target) .article-page:not(:target){display:none}
+ body:has(.article-page:target) .article-page:target{display:block}
+}
+/* Native checkbox switch also works in restricted HTML previews where scripts are blocked. */
+body:has(#night-toggle:checked){--paper:#0d151a;--surface:#142127;--ink:#f4f1e8;--muted:#b0babe;--line:#35444c;--deep:#d9f4ed;--blue:#94b6ff;--shadow:0 16px 40px rgba(0,0,0,.2);color-scheme:dark}
+.theme-tool{display:grid;place-items:center;cursor:pointer;user-select:none;line-height:1}
+.theme-tool::before{content:"☾";font-size:19px}
+body:has(#night-toggle:checked) .theme-tool::before{content:"☀"}
+#night-toggle:focus-visible + .theme-tool{outline:3px solid #ee946e;outline-offset:3px}
+.real-article-image,.real-hero-image,.real-thumb-image{position:absolute;inset:0;width:100%;height:100%;background-position:center;background-repeat:no-repeat;background-size:cover;pointer-events:none}
+.cover-art,.thumb,.hero-visual{position:relative}
+.real-article-image{background-size:contain;z-index:2}
+.real-hero-image{background-size:contain;z-index:2}
+.real-thumb-image{background-size:cover;z-index:1}
+.image-credit{font:11px/1.4 system-ui,-apple-system,Arial,sans-serif;color:var(--muted);text-align:right;margin:-37px 2px 40px}
+.html-hint{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:12px;color:var(--muted);margin:14px 0 0}
+.html-hint strong{color:var(--ink)}
+@media(max-width:600px){.real-article-image{background-size:contain}.image-credit{font-size:10px;margin:-23px 2px 28px}.html-hint{margin-top:12px}}
+
+/* === Versão 3: photographic edition from online editorial/public sources === */
+.hero-visual::before,.hero-visual::after{display:none!important}
+.audit-svg,.cover-art>svg,.thumb>svg{display:none!important}
+.real-thumb-image,.real-article-image,.real-hero-image{display:none!important}
+.hero-visual{background:#ecf2f4}
+.photo-frame{position:relative;isolation:isolate;min-width:0;height:100%;width:100%;background:var(--surface);overflow:hidden}
+.photo-original{display:block;width:100%;height:100%;position:relative;z-index:2;text-decoration:none}
+.real-photo{width:100%;height:100%;display:block;object-position:center;min-height:0;background:transparent;color:transparent;font-size:0}
+.real-photo.fit-cover{object-fit:cover}
+.real-photo.fit-contain{object-fit:contain}
+.photo-fallback{position:absolute;z-index:1;inset:0;display:grid;place-items:center;background:linear-gradient(135deg,#dde5e7,#f3f7f6);color:#4e6269;font-weight:750;letter-spacing:.04em;font-size:12px;text-align:center;padding:20px}
+.photo-original:has(img) {background:transparent}
+.hero-photo{background:#f0f4f5;min-height:440px}
+.hero-photo .real-photo{object-fit:contain}
+.hero-photo .photo-fallback{background:#eef2f0}
+.card-photo .photo-original{height:205px}
+.article-photo{height:350px;min-height:350px;border-radius:18px;background:#f1f4f4}
+.article-photo .photo-original{height:350px}
+.article-photo .real-photo{object-fit:contain}
+.photo-resident,.photo-castlevania{background:#e9eaeb}
+.thumb{padding:0!important}
+.thumb .photo-frame{height:205px}
+.thumb .real-photo{transition:transform .28s ease}
+.news-card:hover .real-photo{transform:scale(1.045)}
+.cover-art{min-height:350px;display:block;background:transparent;border-radius:18px;margin-bottom:22px}
+.cover-art .photo-frame{box-shadow:0 10px 32px #14212e19}
+.image-credit{font-size:11px;margin:0 4px 44px;text-align:right;color:var(--muted);line-height:1.55}
+.image-credit a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+.image-credit a:hover{color:var(--blue)}
+.inline-photo-panel{margin:30px auto 34px;background:var(--surface);padding:12px;border:1px solid var(--line);border-radius:14px}
+.inline-photo-panel img{display:block;width:100%;height:auto;border-radius:9px}
+.inline-photo-panel figcaption{font:12px/1.55 system-ui,-apple-system,sans-serif;color:var(--muted);padding:12px 5px 5px}
+.inline-photo-panel a{color:var(--blue)}
+/* No JS required for navigation and dark mode; keep previous fallback CSS. */
+@media(max-width:600px){
+ .hero-photo{min-height:235px}
+ .article-photo,.article-photo .photo-original{height:240px;min-height:240px}
+ .cover-art{min-height:240px;margin-bottom:15px}
+ .image-credit{margin-bottom:26px;font-size:10px}
+ .thumb,.thumb .photo-frame,.card-photo .photo-original{height:190px}
+ .photo-fallback{font-size:11px}
+}
+
+
+/* === Versão 4: modo noturno padrão + barra utilitária === */
+body{--paper:#0d151a;--surface:#142127;--ink:#f4f1e8;--muted:#b0babe;--line:#35444c;--deep:#d9f4ed;--blue:#94b6ff;--shadow:0 16px 40px rgba(0,0,0,.2);color-scheme:dark}
+body:has(#night-toggle:not(:checked)){--paper:#f6f4ee;--surface:#fffefa;--ink:#151b21;--muted:#67717a;--line:#d9dcd8;--deep:#142b35;--blue:#2156c4;--shadow:0 16px 44px rgba(20,32,40,.08);color-scheme:light}
+body:has(#night-toggle:not(:checked)) .theme-tool::before{content:"☾"}
+body:has(#night-toggle:checked) .theme-tool::before{content:"☀"}
+.daily-info{margin:24px 0 4px;padding:18px 20px 15px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
+.info-date{font-size:11px;font-weight:900;letter-spacing:.15em;color:var(--ink);display:flex;justify-content:space-between;gap:14px;padding:0 0 14px;border-bottom:1px solid var(--line)}
+.info-date span{color:var(--muted);font-weight:750;letter-spacing:.09em}
+.daily-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.daily-box{display:flex;align-items:flex-start;gap:16px;padding:20px 18px 10px 0}
+.daily-box+.daily-box{border-left:1px solid var(--line);padding-left:22px}
+.daily-symbol{flex:0 0 46px;width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:#244a69;color:#ecf1ff;font-size:26px;font-weight:900}
+.daily-symbol.money{background:#25473f;color:#c8ff72;font-family:Georgia,serif}
+.daily-label{font-size:10px;letter-spacing:.12em;font-weight:900;color:var(--muted)}
+.daily-copy strong{font-size:clamp(21px,2.2vw,29px);font-weight:850;letter-spacing:-.04em;line-height:1.2;display:block;margin:5px 0 8px}
+.daily-copy strong small{font-size:13px;font-weight:600;letter-spacing:0;color:var(--muted)}
+.daily-copy p{font-size:12px;line-height:1.55;color:var(--muted);margin:0 0 8px}
+.daily-copy p em{font-style:normal;color:#f0af76}
+.daily-copy a{font-size:11px;color:var(--blue);font-weight:750;text-decoration:none}
+.daily-note{font-size:10px;color:var(--muted);margin:8px 0 0;border-top:1px solid var(--line);padding:11px 0 0}
+.v4-note{font-size:12px;line-height:1.55;color:var(--muted);border:1px solid var(--line);border-radius:12px;padding:13px 17px;background:var(--surface);margin-top:24px}
+/* Photos from publisher URLs: backgrounds fail gracefully, without broken image icons. */
+.photo-frame .photo-original{background-repeat:no-repeat;background-position:center;background-size:contain;display:block;width:100%;height:100%;position:relative;z-index:2;background-color:transparent;color:transparent}
+.photo-frame .photo-original.bg-cover{background-size:cover}
+.photo-frame .photo-original.bg-contain{background-size:contain}
+.photo-frame .photo-fallback{z-index:1;display:flex;align-items:center;justify-content:center;text-align:center;position:absolute;inset:0;color:#b8c6cf;font-size:14px;font-weight:750;padding:20px;pointer-events:none}
+.photo-frame{background:linear-gradient(135deg,#20303b,#3e5264)!important}
+body:has(#night-toggle:not(:checked)) .photo-frame{background:linear-gradient(135deg,#dbe5ed,#b5cbd6)!important}
+@media(max-width:750px){.daily-grid{grid-template-columns:1fr}.daily-box+.daily-box{border-left:0;border-top:1px solid var(--line);padding-left:0}.daily-box{padding:16px 0}.info-date{display:block}.info-date span{display:block;margin-top:4px}.daily-info{padding:16px}.daily-symbol{width:42px;height:42px;flex-basis:42px}.daily-copy strong{font-size:24px}}
+
+.inline-source-photo{height:270px;border-radius:12px;background:#233543 center/contain no-repeat;margin:22px auto;padding:20px;position:relative;display:grid;place-items:end center}.inline-source-photo a{font:12px system-ui;color:#aebed0;text-decoration:underline;background:#12232bdc;border-radius:8px;padding:7px 10px}
+
+/* v5: discreet indicators live in the sticky header, not in the cover */
+.topbar{background:var(--paper)}
+.meta-strip{border-top:1px solid var(--line);background:var(--surface);font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.strip-row{min-height:28px;display:flex;align-items:center;gap:12px;flex-wrap:nowrap;white-space:nowrap;overflow:hidden}
+.stat-pill{display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:11px;line-height:1.2;text-decoration:none;flex:0 0 auto}
+.stat-pill b{color:var(--ink);font-weight:800}
+.stat-pill span:first-child{font-size:14px;color:var(--blue)}
+.stat-pill:hover{text-decoration:underline;color:var(--ink)}
+.strip-divider{color:var(--line)}
+.strip-date{font-size:9px;font-weight:750;letter-spacing:.06em;color:var(--muted);margin-left:auto}
+body .daily-info{display:none}
+.article-page{scroll-margin-top:118px!important}
+/* Off-network fallbacks are nonphotographic on purpose; no fabricated image. */
+.photo-frame{background:#1d303a!important;isolation:isolate;position:relative;overflow:hidden}
+.photo-frame .photo-original{position:absolute;inset:0;z-index:2;background-position:center;background-repeat:no-repeat;background-size:contain;pointer-events:auto}
+.photo-frame .photo-original.bg-cover{background-size:cover}
+.photo-frame .photo-original.bg-contain{background-size:contain}
+.photo-frame .photo-fallback{position:absolute;inset:0;z-index:1;display:grid;place-items:center;padding:18px;color:#f4f3e9!important;background:radial-gradient(circle at 80% 20%,#435d72,#1a2d39 60%,#12202b);text-align:center}
+.photo-fallback-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;max-width:85%}
+.fallback-brand{font-size:clamp(24px,4vw,45px);font-weight:900;letter-spacing:-.04em;color:#ffffff}
+.fallback-description{color:#bed0d8;font-size:13px;font-weight:600}
+.fallback-action{color:#b9d1ff;font-size:12px;text-decoration:underline;text-underline-offset:3px;font-weight:850;margin-top:9px}
+body:has(#night-toggle:not(:checked)) .photo-frame{background:#e5e9ee!important}
+@media(max-width:850px){.strip-date{display:none}}
+@media(max-width:600px){
+ .toprow{height:54px;gap:6px}
+ .brand{gap:6px}
+ .brandmark{width:30px;height:30px;font-size:18px}
+ .brandword{font-size:clamp(14px,4vw,18px)}
+ .tools{gap:3px;margin-left:auto}
+ .tool{height:31px;min-width:31px;border-radius:8px;font-size:12px}
+ .strip-row{min-height:27px;gap:9px}
+ .stat-pill{font-size:10px;gap:3px}
+ .stat-pill span:first-child{font-size:12px}
+ .article-page{scroll-margin-top:96px!important}
+ .fallback-brand{font-size:30px}
+}
+
+/* Try normal IMG loading as well as CSS background; browser-native images are more reliable on mobile. */
+.photo-frame .remote-photo{display:block;position:absolute;inset:0;height:100%;width:100%;object-fit:contain;opacity:0;z-index:3;transition:opacity .1s;pointer-events:none}
+.photo-frame .remote-photo.loaded{opacity:1}
+.photo-frame .remote-photo.loaded~.photo-fallback{display:none}
+.photo-frame.photo-gemini .remote-photo{object-fit:cover}
+
+/* V6: fotos no formato CSS background-image, conforme o HTML que funcionou no dispositivo. */
+.photo-frame{position:relative;isolation:isolate;overflow:hidden}
+.photo-frame .photo-original{position:absolute!important;inset:0!important;z-index:2!important;width:100%!important;height:100%!important;display:block!important;background-repeat:no-repeat!important;background-position:center!important;background-color:transparent!important}
+.photo-frame .photo-original.bg-cover{background-size:cover!important}
+.photo-frame .photo-original.bg-contain{background-size:contain!important}
+.photo-frame .photo-fallback{position:absolute!important;inset:0!important;z-index:1!important;display:grid!important;place-items:center!important;pointer-events:none!important}
+.photo-frame img.remote-photo{display:none!important}
+
+/* V8 image refinements: keep real low-resolution backup at native-friendly size. */
+.photo-frame.photo-metr .photo-original.bg-contain{background-size:45% auto!important}
+/* V8 — imagens reais em camadas: original, espelho público e fallback realmente incorporado quando disponível. */
+.photo-frame .photo-original{background-repeat:no-repeat!important;background-position:center!important;background-color:transparent!important}
+.photo-frame .photo-original.bg-cover{background-size:cover!important}
+.photo-frame .photo-original.bg-contain{background-size:contain!important}
+/* Avoid overlay labels obscuring translucent sourced images; keep fallback under photo only. */
+.photo-frame .photo-fallback{opacity:.35;user-select:none}
+.photo-frame:has([data-not-used]) .photo-fallback{opacity:1}
+.v7-offline{margin:16px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font:12px/1.6 system-ui,-apple-system,sans-serif;color:var(--muted)}
+.v7-offline strong{color:var(--ink)}
+.v7-save{font:700 12px system-ui,-apple-system,sans-serif;border:1px solid var(--blue);border-radius:8px;padding:8px 12px;background:transparent;color:var(--blue);cursor:pointer;margin-top:9px}
+
+/* V8: unchanged editorial V6 layout; compact save icon and reliable embedded photos. */
+.toprow .tools{align-items:center;flex:0 0 auto;gap:6px}
+.tool-save{text-decoration:none;display:inline-grid;place-items:center;font-size:21px;font-weight:750}
+.photo-frame:has([data-image-mode="embedded-real"]) .photo-original{background-position:center!important;background-repeat:no-repeat!important;}
+.photo-metr .photo-original[data-image-mode="embedded-real"]{background-size:contain!important;background-color:#282d34!important}
+.photo-pad .photo-original[data-image-mode="embedded-real"],.photo-tips .photo-original[data-image-mode="embedded-real"]{background-size:contain!important;background-color:#eef1f7!important}
+.photo-frame:has([data-image-mode="remote-external"]) .photo-fallback{font-size:11px!important;opacity:.85!important;letter-spacing:.01em!important}
+/* The iOS fallback is actual user-provided visual evidence, not a METR photo. */
+.save-dialog{position:fixed;inset:0;z-index:1000;background:#000b;display:none;align-items:center;justify-content:center;padding:18px;backdrop-filter:blur(6px)}
+.save-dialog:target{display:flex}
+.save-panel{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 90px #0008;padding:24px;max-width:430px;width:100%;font:14px/1.55 system-ui,-apple-system,sans-serif}
+.save-panel h2{font:800 24px/1.2 system-ui;letter-spacing:-.04em;margin:0 0 11px}
+.save-panel p{margin:10px 0;color:var(--muted)}
+.save-panel .tool{padding:0 14px;width:auto;min-width:0;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.save-actions{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.save-primary{background:var(--blue)!important;color:#101923!important;border-color:var(--blue)!important}
+.save-status{font-size:12px;color:var(--muted);margin-top:15px;min-height:20px}
+@media(max-width:600px){.brandword{font-size:17px}.toprow .tools{gap:5px}.toprow .tool{min-width:34px;height:36px}.tool-save{font-size:21px}}
+
+/* Atualização editorial, 16/out: bloco enxuto sem alterar o projeto gráfico aprovado. */
+.update-brief{display:flex;gap:18px;align-items:center;justify-content:space-between;margin:22px 0 5px;padding:19px 22px;border-radius:15px;background:var(--surface);border:1px solid var(--line);border-left:4px solid #c8ff72;text-decoration:none}
+.update-brief:hover{border-color:var(--blue)}
+.update-brief-copy{flex:1;min-width:0}
+.update-brief .category{color:var(--blue)}
+.update-brief h3{font:700 clamp(19px,2.5vw,25px)/1.22 Georgia,serif;letter-spacing:-.025em;margin:5px 0 3px}
+.update-brief p{font:12px/1.55 system-ui,sans-serif;color:var(--muted);margin:0}
+.update-brief .go{font-size:24px;color:var(--blue)}
+@media(max-width:600px){.update-brief{padding:16px 15px;margin-top:12px}}
+
+
+/* Edicao 003 — mantém a linguagem editorial do modelo aprovado */
+.article-page{display:none!important}.home.hidden{display:none}
+body:not(:has(.article-page:target)) .home{display:block}
+body:has(.article-page:target) .home{display:none}
+body:has(.article-page:target) .article-page:target{display:block!important}
+body:has(.article-page:target) .article-page:not(:target){display:none!important}
+body{--paper:#0d151a;--surface:#142127;--ink:#f4f1e8;--muted:#b0babe;--line:#35444c;--blue:#94b6ff;color-scheme:dark}
+body:has(#night-toggle:not(:checked)){--paper:#f6f4ee;--surface:#fffefa;--ink:#151b21;--muted:#67717a;--line:#d9dcd8;--blue:#2156c4;color-scheme:light}
+.archive-tool{display:inline-flex;align-items:center;justify-content:center;padding:0 12px;min-height:36px;border:1px solid var(--line);border-radius:9px;text-decoration:none;font-size:11px;font-weight:800;background:var(--surface);white-space:nowrap}
+.archive-tool:hover{color:var(--blue);border-color:var(--blue)}.meta-strip{background:var(--surface);border-top:1px solid var(--line)}.stat-pill{display:inline-flex;gap:5px;align-items:center;font-size:11px;color:var(--muted);text-decoration:none}.stat-pill b{color:var(--ink)}.strip-row{min-height:32px;gap:17px}
+.newslink .thumb,.photo-box{background:#193340;position:relative;min-height:205px;overflow:hidden}
+.edition-photo{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.photo-credit{position:absolute;bottom:0;right:0;left:0;background:linear-gradient(transparent,#10202fdc);color:#f5f8ff;font:10px/1.3 system-ui;padding:25px 10px 7px;text-align:right}
+.photo-box.no-photo .edition-photo,.photo-box.no-photo .photo-credit{display:none}
+.source-identity{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;background:radial-gradient(circle at 40% 34%,#31526c,#152c3a 70%);color:#f3f5eb;text-align:center;padding:20px;font-weight:850;font-size:clamp(18px,3vw,29px)}
+.source-circle{display:grid;place-items:center;width:52px;height:52px;border:1px solid #abc1cb;border-radius:100%;color:#c8ff72;font-size:30px}
+.source-identity small{font-size:11px;font-weight:600;color:#bcd2d6;letter-spacing:.05em}
+.feature-heading{font:700 clamp(35px,4.6vw,60px)/1.06 Georgia,serif;letter-spacing:-.065em;margin:16px 0}.hero{min-height:395px}
+.hero-picture{background:#142a38;position:relative;min-height:320px;display:flex;align-items:center;justify-content:center}
+.hero-visual-card{text-align:center;padding:25px;color:#ecf5fa;display:flex;align-items:center;flex-direction:column;gap:20px}
+.hero-visual-card .big{font-size:clamp(68px,10vw,128px);letter-spacing:-.09em;font-weight:950;line-height:1;color:#c8ff72}
+.hero-visual-card .small{font-size:13px;letter-spacing:.22em;color:#a9bfca;font-weight:700}
+.article-cover{height:360px;min-height:360px;border-radius:16px;max-width:830px;margin:20px auto 45px}
+.article-cover .edition-photo{object-fit:contain;background:#193340}
+.article-prose .sourcebox{font:14px/1.6 system-ui;background:var(--surface)}
+.promptbox{margin-top:15px;padding-top:53px}.promptbox span{display:block}.tip-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tip-card{border:1px solid var(--line);background:var(--surface);padding:22px;border-radius:18px}
+.tip-card h3{font:700 25px/1.15 Georgia,serif;letter-spacing:-.03em;margin:10px 0}
+.tip-card p{font-size:13px;color:var(--muted);line-height:1.6}
+.edition-label{font-size:11px;color:var(--muted);font-weight:800;letter-spacing:.09em}
+.disclaimer{padding:16px 19px;border:1px solid var(--line);border-left:3px solid #c8ff72;background:var(--surface);border-radius:9px;font-size:12px;color:var(--muted);margin:36px 0}
+.footer-links{display:flex;gap:16px;flex-wrap:wrap}.footer-links a{text-decoration:underline}
+.no-news{background:var(--surface);border:1px solid var(--line);padding:18px 22px;border-radius:14px;color:var(--muted);font-size:14px}
+@media(max-width:800px){.tip-grid{grid-template-columns:1fr}.hero-picture{min-height:240px}}
+@media(max-width:600px){.strip-row{gap:11px}.archive-tool{padding:0 7px;font-size:10px;min-height:32px}.edition-label{display:none}.hero{min-height:0}.hero-picture{min-height:225px;order:-1}.hero-visual-card .big{font-size:75px}.article-cover{height:245px;min-height:245px}.feature-heading{font-size:40px}.toprow{gap:6px}.toprow .tool{min-width:31px;height:32px;font-size:12px}}
+
+/* Editorias / Cinema e Streaming - edição 003 */
+.stream-head-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.stream-filter{font:800 11px system-ui,sans-serif;color:var(--muted);padding:8px 13px;cursor:pointer;border-radius:100px;border:1px solid var(--line);background:var(--surface)}
+.stream-filter[aria-pressed="true"]{color:#112a31;background:var(--lime);border-color:var(--lime)}
+.stream-brief{margin:0 0 17px;font-size:12px;line-height:1.55;color:var(--muted)}
+.stream-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.stream-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--round);overflow:hidden;display:flex;flex-direction:column}
+.stream-card[hidden]{display:none!important}
+.stream-cover{height:228px;background:linear-gradient(135deg,#354455,#162934);display:block;position:relative;overflow:hidden}
+.stream-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.stream-cover .stream-missing{display:none;align-items:center;justify-content:center;position:absolute;inset:0;font-size:12px;color:#d8e9ee}
+.stream-cover.missing img{display:none}.stream-cover.missing .stream-missing{display:flex}
+.stream-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 9px}
+.stream-type{color:var(--blue);font:850 10px/1.3 system-ui;letter-spacing:.12em;text-transform:uppercase}
+.stream-release{font:850 10px/1.3 system-ui;color:var(--muted);white-space:nowrap}
+.stream-copy{display:flex;flex-direction:column;flex:1;gap:6px;padding:19px}
+.stream-copy h3{font:700 24px/1.13 Georgia,serif;letter-spacing:-.03em;margin:0}
+.stream-platform{color:var(--blue);font-size:12px;font-weight:850;margin:0}
+.stream-copy p{font-size:13px;line-height:1.57;color:var(--muted);margin:0}
+.stream-spacer{flex:1;min-height:10px}
+.stream-credit{font-size:10px!important;line-height:1.4;color:var(--muted)}
+.stream-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:5px}
+.stream-action{font:800 11px/1.25 system-ui,sans-serif;text-align:center;border:1px solid var(--line);border-radius:9px;padding:10px 8px;text-decoration:none;color:var(--ink)}
+.stream-action.primary{background:#27485b;color:#f9fdfc;border-color:#386980}
+.stream-action:hover{border-color:var(--blue)}
+.stream-note{margin-top:16px;border:1px solid var(--line);padding:14px 16px;border-radius:12px;color:var(--muted);font-size:12px;line-height:1.55}
+.stream-note a{color:var(--blue)}
+@media(max-width:930px){.stream-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.stream-grid{grid-template-columns:1fr}.stream-cover{height:242px}.stream-head-actions{justify-content:flex-start}.stream-copy h3{font-size:25px}.stream-copy{padding:17px}.stream-meta{flex-wrap:wrap}.stream-release{white-space:normal}}
+
+/* cinema-layout-v2 */
+/* Card editorial horizontal: cartaz vertical, resumo e links em colunas. */
+.stream-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;align-items:stretch}
+.stream-card{
+ display:grid;grid-template-columns:148px minmax(0,1fr);align-items:start;gap:17px;
+ padding:12px;border:1px solid var(--line);border-radius:19px;overflow:hidden;
+ background:var(--surface);box-shadow:0 8px 28px rgba(3,9,20,.08);
+ transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease
+}
+.stream-card:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:var(--shadow)}
+.stream-cover{
+ position:relative;display:block;width:100%;height:auto;min-height:0;aspect-ratio:2/3;
+ align-self:start;overflow:hidden;border-radius:13px;
+ background:linear-gradient(140deg,#344455,#182c38);box-shadow:0 8px 22px rgba(0,0,0,.21)
+}
+.stream-cover img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center;display:block}
+.stream-cover .stream-missing{padding:10px;font:700 11px/1.5 system-ui,sans-serif;color:#e5ebef;text-align:center}
+.stream-copy{padding:4px 3px 4px 0;min-width:0;gap:8px}
+.stream-meta{align-items:start;gap:7px;margin:0 0 1px;flex-wrap:wrap}
+.stream-type{font-size:9px;line-height:1.45}
+.stream-release{font-size:10px;white-space:normal;line-height:1.4}
+.stream-copy h3{font:700 clamp(19px,1.7vw,25px)/1.15 Georgia,serif;letter-spacing:-.035em;margin:0;text-wrap:pretty}
+.stream-platform{font-size:11px;font-weight:850}
+.stream-copy p{font-size:12px;line-height:1.54}
+.stream-credit{font-size:9px!important;line-height:1.4!important}
+.stream-spacer{min-height:4px}
+.stream-actions{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:4px}
+.stream-action{font:800 10px/1.3 system-ui,sans-serif;padding:10px 7px;min-height:37px;display:flex;align-items:center;justify-content:center;border-radius:9px}
+.stream-action.primary{background:#294e60;border-color:#35687e;color:#f1f7f9}
+.stream-action.primary:hover{background:#37677f;color:#fff}
+@media(max-width:1040px){.stream-grid{grid-template-columns:1fr}.stream-card{grid-template-columns:154px minmax(0,1fr)}.stream-copy h3{font-size:24px}}
+@media(max-width:600px){
+ .stream-grid{grid-template-columns:1fr;gap:13px}
+ .stream-card{grid-template-columns:minmax(96px,35%) minmax(0,1fr);gap:11px;padding:10px;border-radius:15px}
+ .stream-cover{width:100%;height:auto;min-height:0;aspect-ratio:2/3;border-radius:10px}
+ .stream-copy{padding:1px 0 2px 0;gap:6px}
+ .stream-copy h3{font-size:20px;line-height:1.15}
+ .stream-copy p{font-size:11px;line-height:1.44}
+ .stream-type{font-size:9px}.stream-release{font-size:9px}
+ .stream-platform{font-size:11px}
+ .stream-credit{font-size:9px!important}
+ .stream-actions{grid-template-columns:1fr;gap:6px}
+ .stream-action{font-size:10px;padding:8px 5px;min-height:32px}
+ .stream-head-actions{justify-content:flex-start}
+}
+@media(max-width:360px){.stream-card{grid-template-columns:97px minmax(0,1fr)}.stream-copy h3{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.stream-card{transition:none}}
+.photo-box .cover-fallback{display:none}.photo-box.no-photo .cover-fallback{display:flex}.photo-box:not(.no-photo)>img.edition-photo~.source-identity{display:none}.photo-box.no-photo>.source-identity{display:flex}.article-video{margin:1.4rem 0}.article-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#142a38}.article-video figcaption{margin-top:.55rem;font-size:.86em}.detail-cover{display:grid;grid-template-columns:minmax(88px,135px) minmax(0,1fr);gap:1rem;padding:1rem;border:1px solid var(--line);background:var(--surface);border-radius:14px;align-items:center}.detail-poster img{width:100%;height:auto;display:block;border-radius:9px}.detail-poster .stream-missing,.detail-poster.missing img{display:none}.detail-poster.missing .stream-missing{display:block}.detail-cover p{margin:.4rem 0}.edition-credits{flex:1 0 100%;font-size:11px;color:var(--muted);margin-top:.55rem}.edition-credits img{width:48px;height:auto;vertical-align:middle}.bottom{flex-wrap:wrap}#estreias-digitais{scroll-margin-top:115px}.stream-copy h3>a{text-decoration:none}.stream-copy h3>a:hover{text-decoration:underline}.stat-pill [data-stat-value]{font-weight:800;white-space:nowrap}.stat-pill [data-stat-time]{font-size:.8em;color:var(--muted);white-space:nowrap}.strip-row{flex-wrap:wrap;row-gap:4px}@media(max-width:600px){.strip-row{column-gap:8px}.stat-pill{font-size:11px;gap:4px}.stat-pill [data-stat-time]{font-size:9px}.strip-date{display:none}}.brandmark.brand-mascot{display:block;width:47px;height:47px;flex:0 0 47px;background:none;transform:none;border-radius:0;overflow:visible}.brandmark.brand-mascot img{width:100%;height:100%;display:block;object-fit:contain}.brand:has(.brand-mascot){gap:6px}@media(max-width:600px){.brandmark.brand-mascot{width:37px;height:37px;flex-basis:37px}.brand:has(.brand-mascot){gap:4px}}@media(max-width:395px){.toprow:has(.brand-mascot){gap:8px}.toprow .brand:has(.brand-mascot) .brandword{font-size:15px}.toprow:has(.brand-mascot) .tools{gap:4px}.toprow:has(.brand-mascot) .tool{min-width:30px}}.buddha-lane{height:25px;position:relative;pointer-events:none}.buddha-tracker{position:absolute;left:0;bottom:2px;width:37px;height:37px;transform:translateX(var(--buddha-x,0px));visibility:hidden;z-index:1}.buddha-tracker.is-active{visibility:visible}.buddha-tracker img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}.buddha-tracker .buddha-sniff,.buddha-tracker.is-sniffing .buddha-sit{visibility:hidden}.buddha-tracker.is-active.is-sniffing .buddha-sniff{visibility:visible}.buddha-tracker.is-reversing .buddha-sniff{transform:scaleX(-1)}.topbar.buddha-on-track .brand-mascot{visibility:hidden}.topbar .progress{z-index:0}@media(max-width:600px){.buddha-lane{height:21px}.buddha-tracker{width:32px;height:32px}}@media(prefers-reduced-motion:reduce){.buddha-lane{display:none}.topbar.buddha-on-track .brand-mascot{visibility:visible}}.buddha-crossing{position:absolute;top:0;left:0;width:41px;height:41px;z-index:3;pointer-events:none;visibility:hidden;transform:translate3d(var(--cross-x,0px),var(--cross-y,0px),0)}.buddha-crossing.is-moving{visibility:visible}.buddha-crossing img{width:100%;height:100%;display:block;object-fit:contain}.buddha-crossing.is-up img{transform:rotate(180deg)}.topbar.buddha-transitioning .brand-mascot,.topbar.buddha-transitioning #buddha-tracker{opacity:0}@media(max-width:600px){.buddha-crossing{width:34px;height:34px}}@media(prefers-reduced-motion:reduce){.buddha-crossing{display:none!important}.topbar.buddha-transitioning .brand-mascot{opacity:1}}.hero .hero-copy p{font-size:1rem}.cardbody p{font-size:.8125rem}.stream-copy>p:not(.stream-credit){font-size:.8125rem}.article-deck{font-size:calc(clamp(1.0625rem,2.5vw,1.375rem) * var(--reading-scale))}.tool:disabled{opacity:.46;cursor:default}.reading-size-status{position:absolute;z-index:6;top:calc(100% + 6px);right:max(14px,calc((100% - 1120px)/2));color:var(--ink);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:9px;padding:.45rem .65rem;font:600 13px/1.3 system-ui;opacity:0;pointer-events:none}.reading-size-status:empty{padding:0;border:0}.reading-size-status.is-showing{opacity:1}@media(max-width:600px){.hero .hero-copy p{font-size:.9375rem}.stream-copy>p:not(.stream-credit){font-size:.75rem}.article-deck{font-size:calc(1.0625rem * var(--reading-scale))}}
+/* Controles de leitura só em uma rota de matéria; a capa tem tipografia própria. */
+.reading-tools{display:none;gap:inherit}
+body:has(.article-page:target) .reading-tools{display:flex}
+
+/* Fotos editoriais fixas no card; trailer continua na matéria. */
+.photo-box.contains-mark .edition-photo{object-fit:contain;padding:clamp(25px,5vw,60px);background:#f1f5f8}
+.photo-box .photo-credit{max-width:none;white-space:normal;line-height:1.35}
+.photo-box:not(.no-photo)>.cover-fallback{display:none}
+</style></head><body>
+<header class="topbar"><div class="wrap toprow"><a class="brand" href="#capa" aria-label="Voltar à capa do Bom Dia Tech"><picture class="brandmark brand-mascot" aria-hidden="true"><source media="(prefers-reduced-motion: reduce)" srcset="/assets/brand/buddha.png"><source type="image/webp" srcset="/assets/brand/buddha-logo.webp"><img src="/assets/brand/buddha.png" alt="" width="96" height="96" decoding="async"></picture><span class="brandword">BOM DIA, <em>TECH!</em></span></a><div class="topdate">TERÇA-FEIRA · 08 DEZEMBRO 2026 · 07H30</div><div class="tools"><a class="archive-tool" href="/historico.html" title="Ver edições anteriores">Arquivo ↗</a><div class="reading-tools" role="group" aria-label="Tamanho do texto da matéria"><button class="tool" type="button" id="smaller" aria-label="Diminuir texto das matérias" title="Diminuir texto das matérias">A−</button><button class="tool" type="button" id="larger" aria-label="Aumentar texto das matérias" title="Aumentar texto das matérias">A+</button><output id="reading-size-status" class="reading-size-status" role="status" aria-live="polite"></output></div><input class="sr-only" type="checkbox" id="night-toggle" checked aria-label="Modo noturno"/><label class="tool theme-tool" for="night-toggle" title="Alternar tema"><span class="sr-only">Alternar claro e escuro</span></label></div></div><div class="meta-strip"><div class="wrap strip-row"><a class="stat-pill" id="rio-stat" href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer"><b>Rio</b> <strong data-stat-value>25,0 °C</strong> <small data-stat-time>08/12 07:00</small></a><span class="strip-divider" aria-hidden="true">·</span><a class="stat-pill" id="ptax-stat" href="https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios" target="_blank" rel="noopener noreferrer"><b>Dólar PTAX</b> <strong data-stat-value>R$ 5,6706</strong> <small data-stat-time>07/12 13:08</small></a><span class="strip-date">Open-Meteo · BCB (venda) · Horário de Brasília</span></div></div><div class="buddha-crossing" id="buddha-crossing" aria-hidden="true"><img src="/assets/brand/buddha-crossing.webp" alt="" width="96" height="96" decoding="async"></div><div class="buddha-lane" aria-hidden="true"><div id="buddha-tracker" class="buddha-tracker"><img class="buddha-sit" src="/assets/brand/buddha.png" alt="" width="96" height="96" decoding="async"><img class="buddha-sniff" src="/assets/brand/buddha-sniff.webp" alt="" width="96" height="96" decoding="async"></div></div><div class="progress" id="progress" role="progressbar" aria-label="Progresso da leitura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div></header>
+<main class="home" id="capa"><div class="wrap"><section class="masthead"><div class="eyebrow">Seu jornal diário de tecnologia</div><h1>Bom Dia,<br/><span>Tech!</span></h1><p class="leadline">O que importa em inteligência artificial, automação e games.</p><div class="masthead-meta"><span>Brasil · Terça-feira, 08/12/2026</span><span>Edição diária · Nº 011 · 07h30 (Brasília)</span><span>Matérias completas e fontes</span></div></section>
+<a class="hero" href="#contexto-portatil-agentes"><div class="hero-copy"><div><span class="pill" style="color:var(--lime)"><span class="dot"></span> Manchete</span><div class="category" style="margin-top:25px">IA · Padrões abertos</div><h2 class="feature-heading">OpenAI, Microsoft, NVIDIA e Notion defendem contexto portátil para agentes</h2><p>Uma carta conjunta quer que instruções e bases de conhecimento continuem úteis quando você troca de agente.</p></div><span class="readlink">Ler reportagem completa <span class="arrow">↗</span></span></div><div class="hero-picture photo-box" data-cover-for="contexto-portatil-agentes"><img class="edition-photo" src="/assets/editorial/2026-12-08/nvidia.webp" width="1250" height="765" alt="Sede da NVIDIA em Santa Clara em 2018" loading="eager" decoding="async" onerror="this.closest('.photo-box').classList.add('no-photo')"><span class="photo-credit">Arquivo: sede da NVIDIA · Coolcaesar</span><span class="source-identity cover-fallback" aria-label="Imagem indisponível">Imagem indisponível</span></div></a>
+<div class="ticker"><span class="ticker-label">ÚLTIMAS</span><span class="ticker-sep">✦</span><a href="#contexto-portatil-agentes">Agentes de IA</a><span class="ticker-sep">✦</span><a href="#mai-transcribe-2-5">MAI Transcribe</a><span class="ticker-sep">✦</span><a href="#pad">Dica de Power Automate</a><span class="ticker-sep">✦</span><a href="#guns-of-eschaton">Guns of Eschaton</a><span class="ticker-sep">✦</span><a href="#estreias-digitais">Estreias digitais</a></div>
+<div class="sectionhead"><div><div class="index">Editorias / Inteligência artificial</div><h2>Radar IA</h2></div><div class="index">08 dez 2026</div></div>
+<div class="grid-news"><a class="news-card newslink" href="#mai-transcribe-2-5"><div class="thumb photo-box" data-cover-for="mai-transcribe-2-5"><img class="edition-photo" src="/assets/editorial/2026-12-08/microsoft.webp" width="1250" height="833" alt="Prédio 92 da Microsoft em Redmond, foto de 2016" loading="lazy" decoding="async" onerror="this.closest('.photo-box').classList.add('no-photo')"><span class="photo-credit">Arquivo: campus da Microsoft · Coolcaesar</span><span class="source-identity cover-fallback" aria-label="Imagem indisponível">Imagem indisponível</span></div><div class="cardbody"><div class="category">Radar IA · Áudio · 03/12/2026</div><h3>Microsoft leva ao Foundry transcrição com vocabulário personalizado</h3><p>O MAI Transcribe 2.5 aceita até 10 mil termos para reconhecer melhor nomes e jargões em gravações.</p><span class="readlink">Reportagem completa ↗</span></div></a></div>
+
+<div class="sectionhead"><div><div class="index">Editorias / Microsoft</div><h2>Power Automate</h2></div><div class="index">08 dez 2026</div></div>
+<div class="no-news" id="pad"><strong>Sem nova liberação relevante confirmada no fechamento.</strong> As notas consultadas do <a href="https://learn.microsoft.com/pt-br/power-platform/released-versions/power-automate-desktop" target="_blank" rel="noopener noreferrer">Power Automate Desktop</a> e do <a href="https://learn.microsoft.com/pt-br/power-platform/released-versions/power-automate" target="_blank" rel="noopener noreferrer">Power Automate na nuvem</a> não confirmam uma nova liberação relevante para o Brasil. A dica prática de hoje mostra como usar escopos para separar o processamento do tratamento de falhas.</div>
+<div class="sectionhead"><div><div class="index">Editorias / Games</div><h2>Games · Switch 2 e PS5</h2></div><div class="index">08 dez 2026</div></div>
+<div class="grid-news"><a class="news-card newslink" href="#guns-of-eschaton"><div class="thumb photo-box" data-cover-for="guns-of-eschaton"><img class="edition-photo" src="/assets/editorial/2026-12-08/ps5.webp" width="830" height="1000" alt="Console PlayStation 5 e controle DualSense, foto de arquivo" loading="lazy" decoding="async" onerror="this.closest('.photo-box').classList.add('no-photo')"><span class="photo-credit">Arquivo: PS5 com DualSense · Osh33m</span><span class="source-identity cover-fallback" aria-label="Imagem indisponível">Imagem indisponível</span></div><div class="cardbody"><div class="category">Games · PS5 · Lançamento</div><h3>Guns of Eschaton estreia no PS5 com campanha solo e cooperativa</h3><p>O jogo da 4Divinity mistura faroeste sobrenatural e combate inspirado em soulslikes. Não há versão de Switch anunciada.</p><span class="readlink">Reportagem completa ↗</span></div></a></div>
+
+<section id="estreias-digitais" aria-labelledby="stream-heading"><div class="sectionhead"><div><div class="index">Editorias / Cinema & Streaming · The Movie Database</div><h2 id="stream-heading">Radar TMDB <span style="color:var(--blue)">↗</span></h2></div><div class="stream-head-actions" role="group" aria-label="Filtrar sugestões de filmes e séries"><button class="stream-filter" type="button" data-stream-filter="filmes" aria-pressed="true">Filmes</button><button class="stream-filter" type="button" data-stream-filter="series" aria-pressed="false">Séries</button></div></div>
+<p class="stream-brief">Estreias digitais verificadas no Brasil de 07/12, após a edição anterior, até 07h30 de 08/12/2026 (Brasília).</p><div class="stream-grid"><article class="stream-card" data-stream-group="filmes"><a class="stream-cover" href="#filme-cara-de-barro" aria-label="Ler sobre Cara-de-Barro"><img src="https://image.tmdb.org/t/p/w500/tJMx3FDnGvjezfvEKEPHKLTJ8fK.jpg" alt="Pôster do filme de Cara-de-Barro" loading="lazy" onerror="this.closest('.stream-cover').classList.add('missing')"><span class="stream-missing">Pôster indisponível</span></a><div class="stream-copy"><div class="stream-meta"><span class="stream-type">Filme · Compra e aluguel</span><span class="stream-release">08/12/2026 · Lançamento digital no Brasil</span></div><h3><a href="#filme-cara-de-barro">Cara-de-Barro</a></h3><p>O terror da DC está disponível para alugar ou comprar na Loja Prime Video. Não é uma estreia na assinatura.</p><p class="stream-credit">Pôster do filme · <a href="https://www.themoviedb.org/movie/1400940-clayface/releases?language=pt-BR#BR" target="_blank" rel="noopener noreferrer">TMDB ↗</a> · Disponibilidade no Brasil: <a href="https://www.justwatch.com/br/filme/clayface" target="_blank" rel="noopener noreferrer">JustWatch Brasil ↗</a></p><div class="stream-actions"><a class="stream-action primary" href="https://www.primevideo.com/-/pt/detail/0OT8G7BRIMZ4ZZF5LGE0EINT9F?tr=br" target="_blank" rel="noopener noreferrer">Onde assistir ↗</a></div></div></article><article class="stream-card" data-stream-group="series" hidden><a class="stream-cover" href="#serie-only-murders-london" aria-label="Ler sobre Only Murders in London"><img src="https://image.tmdb.org/t/p/w500/cpwpCgSadr6BFSyY7PGs74PbiV9.jpg" alt="Pôster da temporada 6 de Only Murders in London" loading="lazy" onerror="this.closest('.stream-cover').classList.add('missing')"><span class="stream-missing">Pôster indisponível</span></a><div class="stream-copy"><div class="stream-meta"><span class="stream-type">Série · Disney+</span><span class="stream-release">08/12/2026 · Estreia da temporada 6</span></div><h3><a href="#serie-only-murders-london">Only Murders in London</a></h3><p>Charles, Oliver e Mabel trocam Nova York por Londres no novo mistério da série do Disney+.</p><p class="stream-credit">Pôster da temporada 6 · <a href="https://www.themoviedb.org/tv/107113-only-murders-in-the-building/season/6?language=pt-BR" target="_blank" rel="noopener noreferrer">TMDB ↗</a> · Disponibilidade no Brasil: <a href="https://www.disneyplus.com/pt-br/explore/articles/only-murders-in-london" target="_blank" rel="noopener noreferrer">Disney+ Brasil ↗</a></p><div class="stream-actions"><a class="stream-action primary" href="https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf?distributionPartner=google" target="_blank" rel="noopener noreferrer">Onde assistir ↗</a><a class="stream-action" href="https://app.trakt.tv/shows/only-murders-in-the-building" target="_blank" rel="noopener noreferrer">Abrir no Trakt ↗</a></div></div></article></div></section>
+<div class="sectionhead"><div><div class="index">Editorias / Uso prático</div><h2>3 dicas de IA para hoje</h2></div><div class="index">08 dez 2026</div></div>
+<div class="tip-grid"><div class="tip-card"><div class="category">01 · Áudio</div><h3>Monte um glossário para transcrição</h3><p>Comece por nomes e siglas que o transcritor costuma errar. Mantenha só termos recorrentes no seu fluxo.</p><div class="promptbox"><button type="button" class="copybtn" aria-label="Copiar prompt" data-copy="0">Copiar</button><span>Extraia deste material os nomes, siglas e marcas que uma transcrição automática pode confundir. Não acrescente termos que não apareçam no texto.</span></div></div><div class="tip-card"><div class="category">02 · Automação</div><h3>Separe a falha do processamento</h3><p>1. Agrupe as ações principais num escopo Try. 2. Crie um escopo Catch e configure Executar após para falha ou timeout. 3. Teste uma falha controlada numa cópia do fluxo e confirme o resultado no histórico. <a href="https://learn.microsoft.com/en-us/power-automate/guidance/coding-guidelines/error-handling" target="_blank" rel="noopener noreferrer">Documentação da Microsoft ↗</a></p><div class="promptbox"><button type="button" class="copybtn" aria-label="Copiar prompt" data-copy="1">Copiar</button><span>Usando estes exemplos fictícios, proponha testes para erro e timeout em um fluxo com escopos Try e Catch.</span></div></div><div class="tip-card"><div class="category">03 · Agentes</div><h3>Tire instruções do histórico do chat</h3><p>Guarde regras estáveis num arquivo do projeto. Abra uma sessão nova e veja se outro agente entende as mesmas instruções.</p><div class="promptbox"><button type="button" class="copybtn" aria-label="Copiar prompt" data-copy="2">Copiar</button><span>Separe estas instruções em regras estáveis, exemplos de uso e decisões temporárias. Não invente orientações.</span></div></div></div></div>
+<footer class="bottom"><div><strong>Bom Dia, Tech!</strong><br>Edição 011 · Terça-feira, 08.12.2026 · 07h30</div><div class="footer-links"><a href="/historico.html">Histórico de edições</a><a href="/edicoes/2026-12-07.html">Ler a edição 010</a></div><div class="edition-credits"><span><a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer"><img src="https://www.themoviedb.org/assets/v4/logos/v2/blue_short-8e7b30f73a4020692ccca9c88bafe5dcb6f8a62a4c6bc55cd9ba82bb2cd95f6c.svg" width="54" alt="TMDB" style="width:54px;height:auto;vertical-align:middle;margin-right:.4rem"></a> Créditos: metadados de catálogo do <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">TMDB</a>. Disponibilidade: fontes brasileiras indicadas nos cards. This product uses the TMDB API but is not endorsed or certified by TMDB. A disponibilidade pode mudar.</span><br>Temperatura: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>. Câmbio: <a href="https://dadosabertos.bcb.gov.br/dataset/dolar-americano-usd-todos-os-boletins-diarios" target="_blank" rel="noopener noreferrer">Banco Central do Brasil</a>.</div></footer></div></main>
+<section class="article-page" id="contexto-portatil-agentes"><div class="article-shell"><div class="backrow"><a class="back" href="#capa">← Voltar à capa</a><a class="back" href="/historico.html">Histórico ↗</a></div><div class="article-head"><div class="category">IA · Padrões abertos</div><h1>OpenAI, Microsoft, NVIDIA e Notion defendem contexto portátil para agentes</h1><p class="article-deck">Uma carta conjunta quer que instruções e bases de conhecimento continuem úteis quando você troca de agente.</p><div class="byline">Redação Bom Dia, Tech! · 8 de dezembro de 2026</div></div><figure class="cover-art article-cover photo-box" data-cover-for="contexto-portatil-agentes"><img class="edition-photo" src="/assets/editorial/2026-12-08/nvidia.webp" width="1250" height="765" alt="Sede da NVIDIA em Santa Clara em 2018" loading="lazy" decoding="async" onerror="this.closest('.photo-box').classList.add('no-photo')"><figcaption class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg" target="_blank" rel="noopener noreferrer">Arquivo: sede da NVIDIA · Coolcaesar ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a> · versão WebP redimensionada</figcaption><span class="source-identity cover-fallback" aria-label="Imagem indisponível">Imagem indisponível</span></figure><div class="article-prose"><p class="drop">OpenAI, Microsoft, NVIDIA e Notion divulgaram uma carta, datada de 7 de dezembro, a favor de formatos comuns para que equipes possam trocar de agente de IA sem reconstruir todo o contexto. A ideia é manter documentos, instruções de projeto e habilidades em formatos que ferramentas diferentes consigam ler.</p><h2>O que já existe</h2><p>O texto cita o Model Context Protocol (MCP), AGENTS.md, Agent Skills e Agent Plugins. Os quatro nomes não descrevem a mesma coisa: um protocolo conecta ferramentas e dados; AGENTS.md reúne orientações de um projeto; habilidades empacotam procedimentos. A proposta é aproveitar esses formatos como ponto de partida e desenvolver padrões para lacunas que ainda existam.</p><h2>O que muda no trabalho</h2><p>Para uma equipe, um primeiro passo é guardar instruções e exemplos no repositório ou na base de conhecimento, em vez de deixá-los só no histórico de um assistente. A carta não libera um produto nem garante que memória, permissões ou integrações já migrem de um agente para outro. Antes de trocar de ferramenta, vale testar quais partes funcionam e quais precisam de configuração nova.</p><div class="sourcebox"><h3>Fontes e leitura complementar</h3><a href="https://interoperable-context.org/letter" target="_blank" rel="noopener noreferrer">Interoperable Context · carta dos signatários ↗</a><a href="https://agents.md/" target="_blank" rel="noopener noreferrer">AGENTS.md · formato aberto ↗</a></div></div></div></section>
+<section class="article-page" id="mai-transcribe-2-5"><div class="article-shell"><div class="backrow"><a class="back" href="#capa">← Voltar à capa</a><a class="back" href="/historico.html">Histórico ↗</a></div><div class="article-head"><div class="category">Radar IA · Áudio · 03/12/2026</div><h1>Microsoft leva ao Foundry transcrição com vocabulário personalizado</h1><p class="article-deck">O MAI Transcribe 2.5 aceita até 10 mil termos para reconhecer melhor nomes e jargões em gravações.</p><div class="byline">Redação Bom Dia, Tech! · 8 de dezembro de 2026</div></div><figure class="cover-art article-cover photo-box" data-cover-for="mai-transcribe-2-5"><img class="edition-photo" src="/assets/editorial/2026-12-08/microsoft.webp" width="1250" height="833" alt="Prédio 92 da Microsoft em Redmond, foto de 2016" loading="lazy" decoding="async" onerror="this.closest('.photo-box').classList.add('no-photo')"><figcaption class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Building92microsoft.jpg" target="_blank" rel="noopener noreferrer">Arquivo: campus da Microsoft · Coolcaesar ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a> · versão WebP redimensionada</figcaption><span class="source-identity cover-fallback" aria-label="Imagem indisponível">Imagem indisponível</span></figure><div class="article-prose"><p class="drop">A Microsoft disponibilizou o MAI Transcribe 2.5 no Foundry em 3 de dezembro. O modelo transforma fala gravada em texto, identifica mudanças de interlocutor e permite enviar uma lista de até 10 mil palavras para orientar o reconhecimento. É útil quando uma gravação contém marcas, nomes de clientes ou siglas que uma transcrição genérica confundiria.</p><h2>Preço e cobertura</h2><p>A Microsoft anuncia US$ 0,10 por hora de áudio e suporte a 65 idiomas. Valor e disponibilidade podem depender do serviço e da região onde o modelo roda. O anúncio não é confirmação de hospedagem na região brasileira do Azure. Separe ainda o preço da transcrição de outros custos do pipeline, como armazenamento e chamadas a modelos que resumem as gravações.</p><h2>Um teste com áudio real</h2><p>Compare dois trechos do seu fluxo: uma conversa limpa e uma com ruído, interrupções ou sotaques diferentes. Marque nomes, siglas e trocas de locutor que precisam sair certos. Rode os mesmos trechos com e sem vocabulário personalizado. A comparação mede se o recurso resolve o seu problema, sem depender só de um ranking publicado pelo fornecedor.</p><div class="sourcebox"><h3>Fontes e leitura complementar</h3><a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank" rel="noopener noreferrer">Microsoft AI · anúncio e preço ↗</a></div></div></div></section>
+<section class="article-page" id="guns-of-eschaton"><div class="article-shell"><div class="backrow"><a class="back" href="#capa">← Voltar à capa</a><a class="back" href="/historico.html">Histórico ↗</a></div><div class="article-head"><div class="category">Games · PS5 · Lançamento</div><h1>Guns of Eschaton estreia no PS5 com campanha solo e cooperativa</h1><p class="article-deck">O jogo da 4Divinity mistura faroeste sobrenatural e combate inspirado em soulslikes. Não há versão de Switch anunciada.</p><div class="byline">Redação Bom Dia, Tech! · 8 de dezembro de 2026</div></div><figure class="cover-art article-cover photo-box" data-cover-for="guns-of-eschaton"><img class="edition-photo" src="/assets/editorial/2026-12-08/ps5.webp" width="830" height="1000" alt="Console PlayStation 5 e controle DualSense, foto de arquivo" loading="lazy" decoding="async" onerror="this.closest('.photo-box').classList.add('no-photo')"><figcaption class="photo-credit"><a href="https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg" target="_blank" rel="noopener noreferrer">Arquivo: PS5 com DualSense · Osh33m ↗</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0 ↗</a> · versão WebP redimensionada</figcaption><span class="source-identity cover-fallback" aria-label="Imagem indisponível">Imagem indisponível</span></figure><div class="article-prose"><p class="drop">O estúdio Eschatology Entertainment e a publicadora 4Divinity colocaram 8 de dezembro no calendário de Guns of Eschaton. O lançamento tem versões para PS5, Xbox Series X|S e PC. Na edição de PlayStation, a página brasileira identifica o jogo para PS5; não há versão de Switch ou Switch 2 anunciada.</p><h2>Um faroeste sobrenatural</h2><p>A aventura se passa numa fronteira americana alternativa, atravessada por forças sobrenaturais. Em vez de acelerar os encontros, a produção vende uma experiência mais deliberada, com trajetos de exploração, desafios que punem decisões apressadas e um mundo construído em torno do apocalipse. É uma estreia de ação em primeira pessoa, não um RPG de mundo aberto anunciado para consoles Nintendo.</p><h2>Solo ou em dupla</h2><p>A campanha pode ser jogada individualmente ou em cooperativo de dois jogadores. O trailer publicado pelo canal da PlayStation mostra a ambientação e o ritmo do jogo. Quem estiver escolhendo entre edições deve conferir a página brasileira da loja: recursos, idiomas e extras de cada edição aparecem lá, separados da descrição geral do jogo.</p><figure class="article-video"><iframe src="https://www.youtube-nocookie.com/embed/G-bGLHo3BGE" title="Guns of Eschaton · trailer oficial no canal PlayStation" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure><div class="sourcebox"><h3>Fontes e leitura complementar</h3><a href="https://www.4divinity.com/gunsofeschaton" target="_blank" rel="noopener noreferrer">4Divinity · site do jogo ↗</a><a href="https://store.playstation.com/pt-br/concept/10016017" target="_blank" rel="noopener noreferrer">PlayStation Store Brasil · ficha do PS5 ↗</a></div></div></div></section>
+<section class="article-page" id="filme-cara-de-barro"><div class="article-shell"><div class="backrow"><a class="back" href="#estreias-digitais" data-stream-back="filmes">← Voltar a Filmes</a><a class="back" href="/historico.html">Histórico ↗</a></div><div class="article-head"><div class="category">Filme · Compra e aluguel · 08/12/2026 · Lançamento digital no Brasil</div><h1>Cara-de-Barro</h1><p class="article-deck">O terror da DC está disponível para alugar ou comprar na Loja Prime Video. Não é uma estreia na assinatura.</p><div class="byline">Redação Bom Dia, Tech! · 8 de dezembro de 2026</div></div><figure style="margin:0"><img src="https://image.tmdb.org/t/p/w500/tJMx3FDnGvjezfvEKEPHKLTJ8fK.jpg" alt="Pôster do filme de Cara-de-Barro" loading="lazy" width="220" height="330" style="max-width:100%;height:auto;border-radius:14px"><figcaption class="stream-credit">Pôster do filme · <a href="https://www.themoviedb.org/movie/1400940-clayface/releases?language=pt-BR#BR" target="_blank" rel="noopener noreferrer">TMDB ↗</a></figcaption></figure><div class="stream-actions"><a class="stream-action primary" href="https://www.primevideo.com/-/pt/detail/0OT8G7BRIMZ4ZZF5LGE0EINT9F?tr=br" target="_blank" rel="noopener noreferrer">Onde assistir ↗</a></div><div class="article-prose"><p class="drop">O terror Cara-de-Barro chega ao digital no Brasil em 8 de dezembro, segundo o registro regional do TMDB. A Loja Prime Video oferece compra ou aluguel em UHD no catálogo brasileiro. É uma transação avulsa: o filme não está incluído na assinatura nessa oferta.</p><h2>O filme sem spoilers</h2><p>Tom Rhys Harries interpreta Matt Hagen, um ator que vê sua carreira e identidade se desfazerem após uma transformação física. Em vez de narrar um novo caso do Batman, o longa acompanha o próprio antagonista e trata a perda de controle sobre o corpo como o centro da história. James Watkins dirige a produção da DC Studios.</p><h2>Onde procurar e o que conferir</h2><p>O botão do card abre a loja brasileira. O JustWatch confirma opções de compra ou aluguel, mas serviços, preços e versões podem mudar. Veja na ficha da plataforma se o idioma e a resolução atendem ao que você quer antes de pagar. O trailer abaixo é o dublado, publicado pela Warner Bros. Pictures Brasil.</p><figure class="article-video"><iframe src="https://www.youtube-nocookie.com/embed/Qn17zXheL6Q" title="Cara-de-Barro · trailer final oficial dublado" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure><div class="sourcebox"><h3>Fontes e leitura complementar</h3><a href="https://www.dc.com/movies/clayface-2026" target="_blank" rel="noopener noreferrer">DC · ficha oficial ↗</a><a href="https://www.themoviedb.org/movie/1400940-clayface/releases?language=pt-BR#BR" target="_blank" rel="noopener noreferrer">TMDB · datas de lançamento no Brasil ↗</a><a href="https://www.justwatch.com/br/filme/clayface" target="_blank" rel="noopener noreferrer">JustWatch Brasil · disponibilidade ↗</a></div></div></div></section>
+<section class="article-page" id="serie-only-murders-london"><div class="article-shell"><div class="backrow"><a class="back" href="#estreias-digitais" data-stream-back="series">← Voltar a Séries</a><a class="back" href="/historico.html">Histórico ↗</a></div><div class="article-head"><div class="category">Série · Disney+ · 08/12/2026 · Estreia da temporada 6</div><h1>Only Murders in London</h1><p class="article-deck">Charles, Oliver e Mabel trocam Nova York por Londres no novo mistério da série do Disney+.</p><div class="byline">Redação Bom Dia, Tech! · 8 de dezembro de 2026</div></div><figure style="margin:0"><img src="https://image.tmdb.org/t/p/w500/cpwpCgSadr6BFSyY7PGs74PbiV9.jpg" alt="Pôster da temporada 6 de Only Murders in London" loading="lazy" width="220" height="330" style="max-width:100%;height:auto;border-radius:14px"><figcaption class="stream-credit">Pôster da temporada 6 · <a href="https://www.themoviedb.org/tv/107113-only-murders-in-the-building/season/6?language=pt-BR" target="_blank" rel="noopener noreferrer">TMDB ↗</a></figcaption></figure><div class="stream-actions"><a class="stream-action primary" href="https://www.disneyplus.com/pt-br/browse/entity-ef31c7e1-cd0f-4e07-848d-1cbfedb50ddf?distributionPartner=google" target="_blank" rel="noopener noreferrer">Onde assistir ↗</a><a class="stream-action" href="https://app.trakt.tv/shows/only-murders-in-the-building" target="_blank" rel="noopener noreferrer">Abrir no Trakt ↗</a></div><div class="article-prose"><p class="drop">A sexta temporada de Only Murders in the Building estreou no Disney+ em 8 de dezembro sob o título Only Murders in London. São os mesmos investigadores e a mesma série, agora com a investigação do outro lado do Atlântico. A grade brasileira informava a chegada a partir das 5h de Brasília, antes do fechamento desta edição.</p><h2>A temporada sem spoilers</h2><p>A morte de Cinda Canning põe os três podcasters numa pista que os leva a Londres. Fora do Arconia, eles precisam descobrir como a criadora do podcast que os inspirou entrou no centro desse mistério. A mudança de cidade aproxima a série da tradição britânica de histórias de detetive sem deixar de lado o humor do trio.</p><h2>Quem retorna</h2><p>Steve Martin, Martin Short e Selena Gomez continuam como Charles, Oliver e Mabel. O elenco da temporada inclui nomes como Olivia Colman, Nicola Coughlan e David Tennant. Para encontrar o novo arco no aplicativo, busque a série original e selecione a sexta temporada. O trailer abaixo é a versão oficial dublada publicada no Brasil.</p><figure class="article-video"><iframe src="https://www.youtube-nocookie.com/embed/YsF6ekrKhy0" title="Only Murders in London · trailer oficial dublado" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure><div class="sourcebox"><h3>Fontes e leitura complementar</h3><a href="https://www.disneyplus.com/pt-br/explore/articles/only-murders-in-london" target="_blank" rel="noopener noreferrer">Disney+ Brasil · anúncio e elenco ↗</a><a href="https://tangerina.uol.com.br/filmes-series/only-murders-in-london-disney-define-horario-de-estreia-da-6a-temporada/" target="_blank" rel="noopener noreferrer">Tangerina · horário no Brasil ↗</a><a href="https://www.themoviedb.org/tv/107113-only-murders-in-the-building/season/6?language=pt-BR" target="_blank" rel="noopener noreferrer">TMDB · ficha da sexta temporada ↗</a></div></div></div></section>
+<script>
+(function(){
+const root=document.documentElement, night=document.getElementById('night-toggle');
+let readingLevel=10, readingToastTimer;
+const readMinus=document.getElementById('smaller'),readPlus=document.getElementById('larger'),readStatus=document.getElementById('reading-size-status');
+try{
+ const t=localStorage.getItem('bdt-theme');if(t)night.checked=t==='dark';
+ const fs=Number(localStorage.getItem('bdt-scale'));
+ if(fs>=.9&&fs<=1.4)readingLevel=Math.round(fs*10);
+}catch(e){}
+night.addEventListener('change',()=>{try{localStorage.setItem('bdt-theme',night.checked?'dark':'light')}catch(e){}});
+function setReadingSize(level,announce){
+ readingLevel=Math.min(14,Math.max(9,level));
+ root.style.setProperty('--reading-scale',String(readingLevel/10));
+ const pct=readingLevel*10+'%';
+ readMinus.disabled=readingLevel===9;
+ readPlus.disabled=readingLevel===14;
+ readMinus.title='Diminuir texto das matérias · '+pct;
+ readPlus.title='Aumentar texto das matérias · '+pct;
+ if(!announce)return;
+ try{localStorage.setItem('bdt-scale',String(readingLevel/10))}catch(e){}
+ readStatus.textContent='Texto das matérias: '+pct;
+ readStatus.classList.add('is-showing');
+ clearTimeout(readingToastTimer);
+ readingToastTimer=setTimeout(()=>readStatus.classList.remove('is-showing'),1600);
+ if(typeof scheduleReadingProgress==='function')scheduleReadingProgress();
+}
+readMinus.addEventListener('click',()=>setReadingSize(readingLevel-1,true));
+readPlus.addEventListener('click',()=>setReadingSize(readingLevel+1,true));
+setReadingSize(readingLevel,false);
+const prompts=["Extraia deste material os nomes, siglas e marcas que uma transcrição automática pode confundir. Não acrescente termos que não apareçam no texto.", "Usando estes exemplos fictícios, proponha testes para erro e timeout em um fluxo com escopos Try e Catch.", "Separe estas instruções em regras estáveis, exemplos de uso e decisões temporárias. Não invente orientações."];
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const val=prompts[Number(b.dataset.copy)];try{await navigator.clipboard.writeText(val);const toast=document.getElementById('toast');toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800)}catch(e){b.title='Selecione o texto e copie manualmente';}}));
+
+/* Barra de progresso da leitura: acompanha o scroll, inclusive nas matérias abertas via hash. */
+const readingProgress=document.getElementById('progress');
+let progressFramePending=false;
+const buddhaTracker=document.getElementById('buddha-tracker');
+const buddhaHeader=buddhaTracker?.closest('.topbar');
+let lastBuddhaScroll=window.scrollY, buddhaStopTimer;
+const buddhaCross=document.getElementById('buddha-crossing'), buddhaLogo=buddhaHeader?.querySelector('.brand-mascot');
+const buddhaReduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+let buddhaTrackMode=false,buddhaFlight=0;
+function crossBuddha(toTrack,oldTrack){
+ if(!buddhaCross||!buddhaLogo||buddhaReduced.matches)return;
+ const moving=buddhaCross.classList.contains('is-moving');
+ const from=moving?buddhaCross.getBoundingClientRect():(toTrack?buddhaLogo.getBoundingClientRect():oldTrack);
+ const center=(b)=>({x:b.left+b.width/2,y:b.top+b.height/2});
+ const start=center(from), started=performance.now(), token=++buddhaFlight;
+ buddhaHeader.classList.add('buddha-transitioning');
+ buddhaCross.classList.add('is-moving');
+ buddhaCross.classList.toggle('is-up',!toTrack);
+ const destination=toTrack?buddhaTracker:buddhaLogo;
+ function paint(now){
+  if(token!==buddhaFlight)return;
+  const p=Math.min(1,(now-started)/510);
+  const target=center(destination.getBoundingClientRect());
+  const origin=buddhaHeader.getBoundingClientRect();
+  const x=start.x+(target.x-start.x)*p;
+  const bend=toTrack?Math.sin(p*Math.PI)*4:0;
+  const y=start.y+(target.y-start.y)*p+bend;
+  buddhaCross.style.setProperty('--cross-x',(x-origin.left-buddhaCross.offsetWidth/2).toFixed(2)+'px');
+  buddhaCross.style.setProperty('--cross-y',(y-origin.top-buddhaCross.offsetHeight/2).toFixed(2)+'px');
+  if(p<1&&!buddhaReduced.matches){requestAnimationFrame(paint);return;}
+  buddhaCross.classList.remove('is-moving');
+  buddhaHeader.classList.remove('buddha-transitioning');
+ }
+ paint(started);
+}
+function updateBuddha(fraction){
+ if(!buddhaTracker)return;
+ const oldTrack=buddhaTracker.getBoundingClientRect();
+ const width=buddhaHeader.clientWidth, petWidth=buddhaTracker.offsetWidth;
+ buddhaTracker.style.setProperty('--buddha-x',Math.max(0,Math.min(width-petWidth,width*fraction-petWidth/2)).toFixed(2)+'px');
+ const active=window.scrollY>3&&fraction>0;
+ if(!active){clearTimeout(buddhaStopTimer);buddhaTracker.classList.remove('is-sniffing','is-reversing');}
+ buddhaTracker.classList.toggle('is-active',active);
+ buddhaHeader.classList.toggle('buddha-on-track',active);
+ if(active!==buddhaTrackMode){buddhaTrackMode=active;crossBuddha(active,oldTrack);}
+}
+function buddhaScrollMotion(){
+ if(!buddhaTracker)return;
+ const y=window.scrollY;
+ if(y===lastBuddhaScroll)return;
+ buddhaTracker.classList.toggle('is-reversing',y<lastBuddhaScroll);
+ buddhaTracker.classList.toggle('is-sniffing',y>3);
+ lastBuddhaScroll=y;
+ clearTimeout(buddhaStopTimer);
+ buddhaStopTimer=setTimeout(()=>buddhaTracker.classList.remove('is-sniffing'),210);
+}
+window.addEventListener('scroll',buddhaScrollMotion,{passive:true});
+function updateReadingProgress(){
+ progressFramePending=false;
+ if(!readingProgress)return;
+ const doc=document.documentElement;
+ const scrollable=Math.max(0,doc.scrollHeight-doc.clientHeight);
+ const fraction=scrollable>0?Math.min(1,Math.max(0,window.scrollY/scrollable)):0;
+ updateBuddha(fraction);
+ readingProgress.style.width=(fraction*100).toFixed(2)+'%';
+ const orange=[242,138,75], yellow=[244,211,78], green=[68,199,124];
+ const a=fraction<=.5?orange:yellow;
+ const b=fraction<=.5?yellow:green;
+ const t=fraction<=.5?fraction*2:(fraction-.5)*2;
+ const rgb=a.map((value,i)=>Math.round(value+(b[i]-value)*t));
+ readingProgress.style.backgroundColor='rgb('+rgb.join(',')+')';
+ readingProgress.style.boxShadow='0 0 8px rgba('+rgb.join(',')+',.24)';
+ readingProgress.setAttribute('aria-valuenow',String(Math.round(fraction*100)));
+ readingProgress.setAttribute('aria-valuetext',fraction>=.999?'Leitura completa':Math.round(fraction*100)+'% da leitura');
+}
+function scheduleReadingProgress(){
+ if(!progressFramePending){progressFramePending=true;requestAnimationFrame(updateReadingProgress);}
+}
+window.addEventListener('scroll',scheduleReadingProgress,{passive:true});
+window.addEventListener('resize',scheduleReadingProgress);
+window.addEventListener('hashchange',()=>{
+ scheduleReadingProgress();
+ requestAnimationFrame(scheduleReadingProgress);
+});
+scheduleReadingProgress();
+})();
+/* Alterna estreias do dia e lancamentos recentes sem perder a navegacao do jornal. */
+(function(){
+ const filters=[...document.querySelectorAll('[data-stream-filter]')];
+ const entries=[...document.querySelectorAll('[data-stream-group]')];
+ function showStreamGroup(group){
+  filters.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.streamFilter===group)));
+  entries.forEach(item=>{item.hidden=item.dataset.streamGroup!==group;});
+ }
+ filters.forEach(btn=>btn.addEventListener('click',()=>showStreamGroup(btn.dataset.streamFilter)));
+ document.querySelectorAll('[data-stream-back]').forEach(link=>link.addEventListener('click',()=>showStreamGroup(link.dataset.streamBack)));
+ showStreamGroup(location.hash.startsWith('#serie-')?'series':'filmes');
+})();
+</script><script>
+(function(){
+ const rio=document.getElementById('rio-stat'),usd=document.getElementById('ptax-stat');
+ function stamp(s){if(typeof s!=='string'||!/^\d{4}-\d\d-\d\d[T ]\d\d:\d\d/.test(s))return '';return s.slice(8,10)+'/'+s.slice(5,7)+' '+s.slice(11,16)}
+ function paint(node,value,time,source){const ts=stamp(time);if(!ts)return;node.querySelector('[data-stat-value]').textContent=value;node.querySelector('[data-stat-time]').textContent=ts;node.title=source+' · '+time.slice(0,16).replace('T',' ')+' · horário de Brasília';}
+ async function json(u){const c=new AbortController();const t=setTimeout(()=>c.abort(),6500);try{const r=await fetch(u,{signal:c.signal});if(!r.ok)throw Error(String(r.status));return await r.json()}finally{clearTimeout(t)}}
+ const fmt=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'});
+ function bdate(d){const p=Object.fromEntries(fmt.formatToParts(d).map(i=>[i.type,i.value]));return "'"+p.month+'-'+p.day+'-'+p.year+"'"}
+ function update(){
+  const n=new Date(),ptax=new URL('https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)');
+  ptax.search=new URLSearchParams({'@dataInicial':bdate(new Date(n.getTime()-7*86400000)),'@dataFinalCotacao':bdate(n),'$format':'json'});
+  json('https://api.open-meteo.com/v1/forecast?latitude=-22.9068&longitude=-43.1729&current=temperature_2m&timezone=America%2FSao_Paulo').then(d=>{const a=d.current;if(Number.isFinite(a?.temperature_2m))paint(rio,new Intl.NumberFormat('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1}).format(a.temperature_2m)+' °C',a.time,'Open-Meteo · temperatura estimada para o Rio')}).catch(()=>{});
+  json(ptax).then(d=>{const a=(d.value||[]).filter(i=>Number.isFinite(i.cotacaoVenda)&&typeof i.dataHoraCotacao==='string').sort((v,w)=>w.dataHoraCotacao.localeCompare(v.dataHoraCotacao))[0];if(a)paint(usd,new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',minimumFractionDigits:4,maximumFractionDigits:4}).format(a.cotacaoVenda),a.dataHoraCotacao,'Banco Central · PTAX de venda')}).catch(()=>{});
+ }
+ update();setInterval(update,15*60*1000);
+})();
+</script></body></html>
