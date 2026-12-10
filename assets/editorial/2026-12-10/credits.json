@@ -1,0 +1,22 @@
+{
+  "mazda.webp": {
+    "credit": "Foto de arquivo: Vauxford · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Mazda_CX-5_CDTi_2.2_Front.jpg",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2017_Mazda_CX-5_CDTi_2.2_Front.jpg",
+    "permission": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Redimensionada e convertida para WebP; mesma licença."
+  },
+  "openai.webp": {
+    "credit": "Marca: OpenAI · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:OpenAI_Blossom_and_wordmark_combination_2025.svg",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/0/04/OpenAI_Blossom_and_wordmark_combination_2025.svg",
+    "permission": "Domínio público por ausência de originalidade; marca para identificação editorial."
+  },
+  "ps5.webp": {
+    "credit": "Foto de arquivo: Osh33m · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/0/00/PlayStation_5_and_DualSense.jpg",
+    "permission": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Redimensionada e convertida para WebP; mesma licença."
+  }
+}
