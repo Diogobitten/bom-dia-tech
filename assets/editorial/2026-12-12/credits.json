@@ -1,0 +1,21 @@
+{
+  "openai.webp": {
+    "credit": "Marca: OpenAI · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:OpenAI_Blossom_and_wordmark_combination_2025.svg",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/0/04/OpenAI_Blossom_and_wordmark_combination_2025.svg",
+    "permission": "Domínio público por ausência de originalidade; marca para identificação editorial."
+  },
+  "deepmind.webp": {
+    "credit": "Marca: Google DeepMind · Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_DeepMind_2026.svg",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/5/50/Google_DeepMind_2026.svg",
+    "permission": "Domínio público por ausência de originalidade; marca para identificação editorial."
+  },
+  "ps5.webp": {
+    "credit": "Foto de arquivo: Osh33m · CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/0/00/PlayStation_5_and_DualSense.jpg",
+    "permission": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Redimensionada e convertida para WebP; mesma licença."
+  }
+}
