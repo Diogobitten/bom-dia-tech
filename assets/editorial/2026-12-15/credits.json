@@ -1,0 +1,23 @@
+[
+  {
+    "file": "gemini.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Gemini_logo_2025.svg",
+    "credit": "Marca: Google LLC · Wikimedia Commons · domínio público",
+    "license": "PD-textlogo; marca usada para identificação editorial",
+    "image_kind": "marca, não captura"
+  },
+  {
+    "file": "openai.svg",
+    "source": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg",
+    "credit": "Marca: OpenAI · Wikimedia Commons · domínio público",
+    "license": "PD-textlogo; marca usada para identificação editorial",
+    "image_kind": "marca, não captura"
+  },
+  {
+    "file": "ps5.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+    "credit": "Foto de arquivo do PS5: Osh33m · Wikimedia Commons · CC BY-SA 4.0 · redimensionada",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "image_kind": "foto de arquivo"
+  }
+]
