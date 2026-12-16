@@ -1,0 +1,26 @@
+{
+  "claude.svg": {
+    "credit": "Marca Claude: Anthropic · Wikimedia Commons · CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_AI_symbol.svg",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg",
+    "permission": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Símbolo do Claude, imagem ilustrativa",
+    "changes": "Cópia do SVG da marca"
+  },
+  "openai.svg": {
+    "credit": "Marca: OpenAI · Wikimedia Commons · domínio público",
+    "source": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg",
+    "origin": null,
+    "permission": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg",
+    "alt": "Símbolo da OpenAI, imagem ilustrativa do veículo de publicação",
+    "changes": "Cópia do SVG da marca"
+  },
+  "switch2.webp": {
+    "credit": "Foto de arquivo: Crisco 1492 · Wikimedia Commons · CC BY-SA 4.0 · redimensionada",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
+    "origin": "https://upload.wikimedia.org/wikipedia/commons/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg",
+    "permission": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Nintendo Switch 2 em modo portátil, foto de arquivo, não uma captura de Metroid",
+    "changes": "Redimensionada e convertida para WebP"
+  }
+}
