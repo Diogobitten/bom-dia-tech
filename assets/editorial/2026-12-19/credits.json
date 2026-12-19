@@ -1,0 +1,26 @@
+[
+  {
+    "path": "gemini.svg",
+    "credit": "Marca: Google · Wikimedia Commons · domínio público",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Gemini_logo_2025.svg",
+    "kind": "marca editorial"
+  },
+  {
+    "path": "openai-live-1-2.svg",
+    "credit": "Símbolo: OpenAI · Wikimedia Commons · domínio público",
+    "source": "https://commons.wikimedia.org/wiki/File:OpenAI_logo_2025_(symbol).svg",
+    "kind": "marca editorial"
+  },
+  {
+    "path": "switch2.webp",
+    "credit": "Foto de arquivo do Switch 2: AOMAF2024 / Wikimedia Commons · CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_console_in_handheld_mode.png",
+    "kind": "imagem editorial otimizada"
+  },
+  {
+    "path": "ps5.webp",
+    "credit": "Foto de arquivo do PS5: Howardcorn33 / Wikimedia Commons · CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+    "kind": "imagem editorial otimizada"
+  }
+]
