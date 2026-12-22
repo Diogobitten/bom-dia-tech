@@ -1,0 +1,26 @@
+[
+  {
+    "path": "anthropic.webp",
+    "credit": "Foto de arquivo: Alecsandra Dragoi / DSIT · Wikimedia Commons · CC BY 2.0 · WebP",
+    "source": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "path": "openai.webp",
+    "credit": "Foto de arquivo: Steve Jurvetson / Wikimedia Commons · CC BY 2.0 · WebP",
+    "source": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "path": "ps5.webp",
+    "credit": "Foto de arquivo: Osh33m / Wikimedia Commons · CC BY-SA 4.0 · WebP",
+    "source": "https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "path": "switch2.webp",
+    "credit": "Foto de arquivo: AOMAF2024 / Wikimedia Commons · CC0 · WebP",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_console_in_handheld_mode.png",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+]
