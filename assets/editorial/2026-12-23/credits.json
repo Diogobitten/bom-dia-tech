@@ -1,0 +1,20 @@
+[
+  {
+    "credit": "Foto de arquivo: Coolcaesar / Wikimedia Commons · CC BY 4.0 · WebP",
+    "source": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "path": "openai.webp"
+  },
+  {
+    "credit": "Foto de arquivo: Anthony Quintano / Wikimedia Commons · CC BY 2.0 · WebP",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_Google_Logo_(52640780843).jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "path": "google.webp"
+  },
+  {
+    "credit": "Logotipo de arquivo: Capcom / Wikimedia Commons · domínio público (marca) · WebP",
+    "source": "https://commons.wikimedia.org/wiki/File:RE_Requiem_logo.png",
+    "license": "https://commons.wikimedia.org/wiki/File:RE_Requiem_logo.png",
+    "path": "requiem.webp"
+  }
+]
