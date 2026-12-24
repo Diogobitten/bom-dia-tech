@@ -1,0 +1,30 @@
+[
+  {
+    "path": "openai.webp",
+    "credit": "Foto de arquivo: Coolcaesar / Wikimedia Commons · CC BY 4.0 · WebP",
+    "source": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "path": "google.webp",
+    "credit": "Foto de arquivo: Anthony Quintano / Wikimedia Commons · CC BY 2.0 · WebP",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Headquarters_Google_Logo_(52640780843).jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "path": "merge.webp",
+    "credit": "Divulgação: Eastasiasoft / ZOO Corporation · kit oficial de imprensa",
+    "source": "https://www.eastasiasoft.com/games/Merge-Match-March",
+    "license": "https://www.eastasiasoft.com/pr/GUMYz9KU8",
+    "original_file": "artwork/MergeMatchMarch_artwork.jpg",
+    "usage": "Kit oficial de imprensa do jogo, imagem editada em WebP para cobertura editorial"
+  },
+  {
+    "path": "demon.webp",
+    "credit": "Captura de arquivo: Fabraz / Playtonic Friends · kit de imprensa do jogo original",
+    "source": "https://press.playtonic-games.com/index.php/s/6Wf3aWXpyykHQKK?dir=/Screenshots/Demon%20Turf",
+    "license": "Kit oficial de imprensa para divulgação editorial citado na página oficial do jogo",
+    "original_file": "Screenshots/Demon Turf/1.png",
+    "usage": "Captura do jogo original, não da edição Switch 2"
+  }
+]
